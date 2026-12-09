@@ -1,0 +1,106 @@
+site_name: Roadmap to SRA — Nokia SRC Study System
+site_description: End-to-end Nokia Service Routing Certification (NRS I → NRS II → SRA) theory guides and verified SR OS MD-CLI lab references.
+repo_name: EnricoGregorini/Roadmap-to-SRA
+repo_url: https://github.com/EnricoGregorini/Roadmap-to-SRA
+site_url: https://enricogregorini.github.io/Roadmap-to-SRA/
+
+theme:
+  name: material
+  language: en
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: cyan
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      accent: cyan
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+  font:
+    text: Inter
+    code: JetBrains Mono
+  features:
+    - navigation.tabs
+    - navigation.tabs.sticky
+    - navigation.sections
+    - navigation.indexes
+    - navigation.top
+    - navigation.footer
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - content.code.select
+    - toc.follow
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+
+plugins:
+  - search
+
+extra:
+  generator: false
+
+copyright: Independent study resource — not affiliated with or endorsed by Nokia.
+
+nav:
+  - Home & Roadmap: index.md
+  - Written Exams (12):
+      - exams/index.md
+      - NRS I:
+          - "4A0-111 · Networks & Services Fundamentals": exams/nrs1-4a0-111-fundamentals.md
+      - NRS II:
+          - "4A0-113 · OSPF Routing Protocol": exams/nrs2-4a0-113-ospf.md
+          - "4A0-112 · IS-IS Routing Protocol": exams/nrs2-4a0-112-isis.md
+          - "4A0-103 · MPLS": exams/nrs2-4a0-103-mpls.md
+          - "4A0-104 · Services Architecture": exams/nrs2-4a0-104-services-architecture.md
+          - "4A0-114 · BGP Fundamentals for Services": exams/nrs2-4a0-114-bgp-fundamentals.md
+      - SRA:
+          - "4A0-116 · Segment Routing": exams/sra-4a0-116-segment-routing.md
+          - "4A0-102 · BGP for Internet Routing": exams/sra-4a0-102-bgp-internet.md
+          - "4A0-105 · VPLS": exams/sra-4a0-105-vpls.md
+          - "4A0-106 · VPRN": exams/sra-4a0-106-vprn.md
+          - "4A0-107 · Quality of Service (QoS)": exams/sra-4a0-107-qos.md
+          - "4A0-115 · EVPN Services": exams/sra-4a0-115-evpn.md
+  - MD-CLI Lab Cards (36):
+      - lab-cards/index.md
+      - "01 · SR OS & Base": lab-cards/01-sros-base.md
+      - "02 · IGP (IS-IS & OSPF)": lab-cards/02-igp.md
+      - "03 · MPLS & RSVP-TE": lab-cards/03-mpls-rsvpte.md
+      - "04 · Services Base": lab-cards/04-services-base.md
+      - "05 · BGP": lab-cards/05-bgp.md
+      - "06 · VPLS": lab-cards/06-vpls.md
+      - "07 · VPRN": lab-cards/07-vprn.md
+      - "08 · QoS": lab-cards/08-qos.md
+      - "09 · Segment Routing": lab-cards/09-segment-routing.md
+      - "10 · EVPN": lab-cards/10-evpn.md
+      - "11 · Master Verify & OAM": lab-cards/11-verify-oam.md
+  - Field Guides (4):
+      - field-guides/index.md
+      - "BGP for Internet Routing": field-guides/bgp-internet-routing.md
+      - "VPLS & PBB": field-guides/vpls-pbb.md
+      - "VPRN & Inter-AS": field-guides/vprn-inter-as.md
+      - "Quality of Service (QoS)": field-guides/qos.md
